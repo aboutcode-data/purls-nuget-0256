@@ -1,4 +1,6 @@
 - pkg:nuget/BootstrapBlazor.Middleware@1.0.0
+- pkg:nuget/BootstrapBlazor.Middleware@11.0.0
+- pkg:nuget/BootstrapBlazor.Middleware@11.0.0-rc.3.1
 - pkg:nuget/BootstrapBlazor.Middleware@7.0.0
 - pkg:nuget/BootstrapBlazor.Middleware@8.0.0
 - pkg:nuget/BootstrapBlazor.Middleware@9.0.0
