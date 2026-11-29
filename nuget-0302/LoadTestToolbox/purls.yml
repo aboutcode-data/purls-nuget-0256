@@ -13,3 +13,5 @@
 - pkg:nuget/LoadTestToolbox@1.0.0
 - pkg:nuget/LoadTestToolbox@1.1.0
 - pkg:nuget/LoadTestToolbox@2.0.0
+- pkg:nuget/LoadTestToolbox@3.0.0
+- pkg:nuget/LoadTestToolbox@3.1.0
