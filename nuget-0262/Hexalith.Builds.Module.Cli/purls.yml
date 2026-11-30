@@ -6,6 +6,8 @@
 - pkg:nuget/Hexalith.Builds.Module.Cli@5.0.0
 - pkg:nuget/Hexalith.Builds.Module.Cli@5.0.1
 - pkg:nuget/Hexalith.Builds.Module.Cli@5.1.0
+- pkg:nuget/Hexalith.Builds.Module.Cli@6.11.2
+- pkg:nuget/Hexalith.Builds.Module.Cli@6.11.3
 - pkg:nuget/Hexalith.Builds.Module.Cli@6.3.2
 - pkg:nuget/Hexalith.Builds.Module.Cli@6.3.4
 - pkg:nuget/Hexalith.Builds.Module.Cli@6.4.0
