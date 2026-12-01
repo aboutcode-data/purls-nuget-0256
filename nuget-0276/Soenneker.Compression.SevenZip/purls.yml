@@ -10,6 +10,7 @@
 - pkg:nuget/Soenneker.Compression.SevenZip@11.0.1086
 - pkg:nuget/Soenneker.Compression.SevenZip@11.0.1089
 - pkg:nuget/Soenneker.Compression.SevenZip@11.0.1092
+- pkg:nuget/Soenneker.Compression.SevenZip@11.0.1093
 - pkg:nuget/Soenneker.Compression.SevenZip@3.0.10
 - pkg:nuget/Soenneker.Compression.SevenZip@3.0.100
 - pkg:nuget/Soenneker.Compression.SevenZip@3.0.101
