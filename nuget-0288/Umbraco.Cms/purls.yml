@@ -266,9 +266,11 @@
 - pkg:nuget/Umbraco.Cms@17.5.1
 - pkg:nuget/Umbraco.Cms@17.5.2
 - pkg:nuget/Umbraco.Cms@17.8.0
+- pkg:nuget/Umbraco.Cms@17.9.0-rc2
 - pkg:nuget/Umbraco.Cms@18.0.0
 - pkg:nuget/Umbraco.Cms@18.0.1
 - pkg:nuget/Umbraco.Cms@18.3.0
+- pkg:nuget/Umbraco.Cms@18.4.0-rc2
 - pkg:nuget/Umbraco.Cms@19.0.0-beta1
 - pkg:nuget/Umbraco.Cms@9.0.0
 - pkg:nuget/Umbraco.Cms@9.0.0-rc001
