@@ -1,3 +1,12 @@
+- pkg:nuget/Soenneker.Google.DataManager.Conversions@11.0.32
+- pkg:nuget/Soenneker.Google.DataManager.Conversions@11.0.34
+- pkg:nuget/Soenneker.Google.DataManager.Conversions@11.0.35
+- pkg:nuget/Soenneker.Google.DataManager.Conversions@11.0.43
+- pkg:nuget/Soenneker.Google.DataManager.Conversions@11.0.44
+- pkg:nuget/Soenneker.Google.DataManager.Conversions@11.0.47
+- pkg:nuget/Soenneker.Google.DataManager.Conversions@11.0.48
+- pkg:nuget/Soenneker.Google.DataManager.Conversions@11.0.52
+- pkg:nuget/Soenneker.Google.DataManager.Conversions@11.0.58
 - pkg:nuget/Soenneker.Google.DataManager.Conversions@4.0.10
 - pkg:nuget/Soenneker.Google.DataManager.Conversions@4.0.14
 - pkg:nuget/Soenneker.Google.DataManager.Conversions@4.0.27
