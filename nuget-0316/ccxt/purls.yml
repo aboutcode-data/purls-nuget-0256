@@ -333,3 +333,4 @@
 - pkg:nuget/ccxt@4.5.89
 - pkg:nuget/ccxt@4.5.92
 - pkg:nuget/ccxt@4.5.93
+- pkg:nuget/ccxt@4.5.95
