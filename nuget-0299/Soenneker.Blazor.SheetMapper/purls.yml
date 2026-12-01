@@ -11,6 +11,7 @@
 - pkg:nuget/Soenneker.Blazor.SheetMapper@11.0.743
 - pkg:nuget/Soenneker.Blazor.SheetMapper@11.0.745
 - pkg:nuget/Soenneker.Blazor.SheetMapper@11.0.749
+- pkg:nuget/Soenneker.Blazor.SheetMapper@11.0.757
 - pkg:nuget/Soenneker.Blazor.SheetMapper@3.0.1
 - pkg:nuget/Soenneker.Blazor.SheetMapper@3.0.10
 - pkg:nuget/Soenneker.Blazor.SheetMapper@3.0.103
