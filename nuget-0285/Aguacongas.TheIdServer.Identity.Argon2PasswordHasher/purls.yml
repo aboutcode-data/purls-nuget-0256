@@ -1,4 +1,5 @@
 - pkg:nuget/Aguacongas.TheIdServer.Identity.Argon2PasswordHasher@10.0.0
+- pkg:nuget/Aguacongas.TheIdServer.Identity.Argon2PasswordHasher@11.1.1
 - pkg:nuget/Aguacongas.TheIdServer.Identity.Argon2PasswordHasher@8.0.0
 - pkg:nuget/Aguacongas.TheIdServer.Identity.Argon2PasswordHasher@8.0.0-preview1-0001
 - pkg:nuget/Aguacongas.TheIdServer.Identity.Argon2PasswordHasher@8.0.1
