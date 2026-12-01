@@ -2,3 +2,5 @@
 - pkg:nuget/JGUZDV.Extensions.OpenTelemetry@1.0.1
 - pkg:nuget/JGUZDV.Extensions.OpenTelemetry@1.0.2
 - pkg:nuget/JGUZDV.Extensions.OpenTelemetry@1.0.3
+- pkg:nuget/JGUZDV.Extensions.OpenTelemetry@1.2.0
+- pkg:nuget/JGUZDV.Extensions.OpenTelemetry@2.0.0
