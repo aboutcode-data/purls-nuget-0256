@@ -2,6 +2,7 @@
 - pkg:nuget/Soenneker.Documents.Typed@11.0.167
 - pkg:nuget/Soenneker.Documents.Typed@11.0.169
 - pkg:nuget/Soenneker.Documents.Typed@11.0.170
+- pkg:nuget/Soenneker.Documents.Typed@11.0.180
 - pkg:nuget/Soenneker.Documents.Typed@3.0.1
 - pkg:nuget/Soenneker.Documents.Typed@3.0.2
 - pkg:nuget/Soenneker.Documents.Typed@3.0.3
