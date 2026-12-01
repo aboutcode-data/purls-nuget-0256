@@ -49,3 +49,5 @@
 - pkg:nuget/PepperDash.Essentials.Plugin.LgDisplay@2.8.0-feature-add-remote-control-support.5
 - pkg:nuget/PepperDash.Essentials.Plugin.LgDisplay@2.9.0-feature-add-mock-device.10
 - pkg:nuget/PepperDash.Essentials.Plugin.LgDisplay@2.9.0-feature-add-mock-device.6
+- pkg:nuget/PepperDash.Essentials.Plugin.LgDisplay@3.0.0-feature-migrate-to-v3-essentials.17
+- pkg:nuget/PepperDash.Essentials.Plugin.LgDisplay@3.0.0-feature-migrate-to-v3-essentials.18
