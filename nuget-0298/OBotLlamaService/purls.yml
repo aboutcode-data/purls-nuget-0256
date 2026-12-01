@@ -38,6 +38,8 @@
 - pkg:nuget/OBotLlamaService@26.10.31
 - pkg:nuget/OBotLlamaService@26.10.35
 - pkg:nuget/OBotLlamaService@26.11.16
+- pkg:nuget/OBotLlamaService@26.11.30
+- pkg:nuget/OBotLlamaService@26.12.1
 - pkg:nuget/OBotLlamaService@26.3.27
 - pkg:nuget/OBotLlamaService@26.3.28
 - pkg:nuget/OBotLlamaService@26.3.29
