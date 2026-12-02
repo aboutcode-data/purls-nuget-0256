@@ -275,6 +275,7 @@
 - pkg:nuget/Curiosity.CLI@26.10.7555
 - pkg:nuget/Curiosity.CLI@26.11.8128
 - pkg:nuget/Curiosity.CLI@26.11.8598
+- pkg:nuget/Curiosity.CLI@26.12.8839
 - pkg:nuget/Curiosity.CLI@26.3.65133
 - pkg:nuget/Curiosity.CLI@26.5.865
 - pkg:nuget/Curiosity.CLI@26.6.1428
