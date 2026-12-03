@@ -1,3 +1,5 @@
+- pkg:nuget/Aiursoft.CSTools@10.0.7
+- pkg:nuget/Aiursoft.CSTools@10.0.8
 - pkg:nuget/Aiursoft.CSTools@6.0.0
 - pkg:nuget/Aiursoft.CSTools@6.0.22
 - pkg:nuget/Aiursoft.CSTools@6.0.23
