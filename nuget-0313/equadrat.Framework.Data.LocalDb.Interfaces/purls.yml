@@ -20,3 +20,4 @@
 - pkg:nuget/equadrat.Framework.Data.LocalDb.Interfaces@8.1.4-prerelease-00354
 - pkg:nuget/equadrat.Framework.Data.LocalDb.Interfaces@8.3.0-prerelease-00007
 - pkg:nuget/equadrat.Framework.Data.LocalDb.Interfaces@8.3.1-prerelease-00017
+- pkg:nuget/equadrat.Framework.Data.LocalDb.Interfaces@9.0.0-prerelease-00045
