@@ -4,6 +4,10 @@
 - pkg:nuget/Soenneker.Mistral.HttpClients@11.0.175
 - pkg:nuget/Soenneker.Mistral.HttpClients@11.0.179
 - pkg:nuget/Soenneker.Mistral.HttpClients@11.0.182
+- pkg:nuget/Soenneker.Mistral.HttpClients@11.0.186
+- pkg:nuget/Soenneker.Mistral.HttpClients@11.0.188
+- pkg:nuget/Soenneker.Mistral.HttpClients@11.0.191
+- pkg:nuget/Soenneker.Mistral.HttpClients@11.0.195
 - pkg:nuget/Soenneker.Mistral.HttpClients@4.0.102
 - pkg:nuget/Soenneker.Mistral.HttpClients@4.0.109
 - pkg:nuget/Soenneker.Mistral.HttpClients@4.0.12
