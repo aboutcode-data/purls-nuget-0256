@@ -959,6 +959,7 @@
 - pkg:nuget/Uno.WinUI.Graphics3DGL@6.8.0-dev.393
 - pkg:nuget/Uno.WinUI.Graphics3DGL@6.8.0-dev.436
 - pkg:nuget/Uno.WinUI.Graphics3DGL@6.8.0-dev.437
+- pkg:nuget/Uno.WinUI.Graphics3DGL@6.8.0-dev.443
 - pkg:nuget/Uno.WinUI.Graphics3DGL@7.0.0-dev.1447
 - pkg:nuget/Uno.WinUI.Graphics3DGL@7.0.0-dev.1455
 - pkg:nuget/Uno.WinUI.Graphics3DGL@7.0.0-dev.1464
@@ -1052,4 +1053,5 @@
 - pkg:nuget/Uno.WinUI.Graphics3DGL@7.1.0-dev.645
 - pkg:nuget/Uno.WinUI.Graphics3DGL@7.1.0-dev.653
 - pkg:nuget/Uno.WinUI.Graphics3DGL@7.1.0-dev.677
+- pkg:nuget/Uno.WinUI.Graphics3DGL@7.1.0-dev.681
 - pkg:nuget/Uno.WinUI.Graphics3DGL@7.1.0-dev.77
