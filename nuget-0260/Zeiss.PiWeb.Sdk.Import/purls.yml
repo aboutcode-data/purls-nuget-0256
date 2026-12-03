@@ -31,3 +31,5 @@
 - pkg:nuget/Zeiss.PiWeb.Sdk.Import@1.0.1-beta0053-212
 - pkg:nuget/Zeiss.PiWeb.Sdk.Import@1.1.1-beta0017-287
 - pkg:nuget/Zeiss.PiWeb.Sdk.Import@1.1.1-beta0020-293
+- pkg:nuget/Zeiss.PiWeb.Sdk.Import@1.1.2-beta0007-308
+- pkg:nuget/Zeiss.PiWeb.Sdk.Import@1.1.2-beta0010-310
