@@ -15,6 +15,9 @@
 - pkg:nuget/Soenneker.Cloudflare.Utils.Client@11.0.1165
 - pkg:nuget/Soenneker.Cloudflare.Utils.Client@11.0.1167
 - pkg:nuget/Soenneker.Cloudflare.Utils.Client@11.0.1182
+- pkg:nuget/Soenneker.Cloudflare.Utils.Client@11.0.1186
+- pkg:nuget/Soenneker.Cloudflare.Utils.Client@11.0.1192
+- pkg:nuget/Soenneker.Cloudflare.Utils.Client@11.0.1194
 - pkg:nuget/Soenneker.Cloudflare.Utils.Client@3.0.1
 - pkg:nuget/Soenneker.Cloudflare.Utils.Client@3.0.10
 - pkg:nuget/Soenneker.Cloudflare.Utils.Client@3.0.100
