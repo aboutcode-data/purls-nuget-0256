@@ -68,3 +68,4 @@
 - pkg:nuget/NUnit3TestAdapter@5.1.0-alpha.2
 - pkg:nuget/NUnit3TestAdapter@5.1.0-alpha.3
 - pkg:nuget/NUnit3TestAdapter@5.1.0-alpha.5
+- pkg:nuget/NUnit3TestAdapter@6.4.0
