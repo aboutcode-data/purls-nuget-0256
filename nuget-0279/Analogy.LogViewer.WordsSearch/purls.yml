@@ -17,6 +17,7 @@
 - pkg:nuget/Analogy.LogViewer.WordsSearch@0.8.0
 - pkg:nuget/Analogy.LogViewer.WordsSearch@0.9.0
 - pkg:nuget/Analogy.LogViewer.WordsSearch@0.9.1
+- pkg:nuget/Analogy.LogViewer.WordsSearch@10.0.0
 - pkg:nuget/Analogy.LogViewer.WordsSearch@3.8.0
 - pkg:nuget/Analogy.LogViewer.WordsSearch@3.8.2
 - pkg:nuget/Analogy.LogViewer.WordsSearch@3.8.2.1
