@@ -18,6 +18,14 @@
 - pkg:nuget/Soenneker.Managers.Runners@11.0.2762
 - pkg:nuget/Soenneker.Managers.Runners@11.0.2769
 - pkg:nuget/Soenneker.Managers.Runners@11.0.2770
+- pkg:nuget/Soenneker.Managers.Runners@11.0.2782
+- pkg:nuget/Soenneker.Managers.Runners@11.0.2785
+- pkg:nuget/Soenneker.Managers.Runners@11.0.2786
+- pkg:nuget/Soenneker.Managers.Runners@11.0.2788
+- pkg:nuget/Soenneker.Managers.Runners@11.0.2790
+- pkg:nuget/Soenneker.Managers.Runners@11.0.2792
+- pkg:nuget/Soenneker.Managers.Runners@11.0.2795
+- pkg:nuget/Soenneker.Managers.Runners@11.0.2797
 - pkg:nuget/Soenneker.Managers.Runners@3.0.1
 - pkg:nuget/Soenneker.Managers.Runners@3.0.10
 - pkg:nuget/Soenneker.Managers.Runners@3.0.100
