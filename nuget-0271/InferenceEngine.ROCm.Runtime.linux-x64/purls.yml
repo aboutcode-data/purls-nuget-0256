@@ -1,0 +1,2 @@
+- pkg:nuget/InferenceEngine.ROCm.Runtime.linux-x64@1.24.1.44
+- pkg:nuget/InferenceEngine.ROCm.Runtime.linux-x64@1.24.1.49
