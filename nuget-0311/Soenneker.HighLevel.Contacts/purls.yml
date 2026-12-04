@@ -10,6 +10,9 @@
 - pkg:nuget/Soenneker.HighLevel.Contacts@11.0.337
 - pkg:nuget/Soenneker.HighLevel.Contacts@11.0.341
 - pkg:nuget/Soenneker.HighLevel.Contacts@11.0.342
+- pkg:nuget/Soenneker.HighLevel.Contacts@11.0.356
+- pkg:nuget/Soenneker.HighLevel.Contacts@11.0.358
+- pkg:nuget/Soenneker.HighLevel.Contacts@11.0.362
 - pkg:nuget/Soenneker.HighLevel.Contacts@4.0.101
 - pkg:nuget/Soenneker.HighLevel.Contacts@4.0.103
 - pkg:nuget/Soenneker.HighLevel.Contacts@4.0.112
