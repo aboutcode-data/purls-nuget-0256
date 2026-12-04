@@ -1,3 +1,5 @@
 - pkg:nuget/SplatDev.Umbraco.Plugins.Schema2Yaml@1.0.6
 - pkg:nuget/SplatDev.Umbraco.Plugins.Schema2Yaml@2.0.10
 - pkg:nuget/SplatDev.Umbraco.Plugins.Schema2Yaml@2.0.9
+- pkg:nuget/SplatDev.Umbraco.Plugins.Schema2Yaml@2.1.4
+- pkg:nuget/SplatDev.Umbraco.Plugins.Schema2Yaml@2.1.5
