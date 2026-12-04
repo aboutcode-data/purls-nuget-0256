@@ -5,6 +5,7 @@
 - pkg:nuget/CentroSoftware.SamWebApiSdk@0.1.4
 - pkg:nuget/CentroSoftware.SamWebApiSdk@0.10.0
 - pkg:nuget/CentroSoftware.SamWebApiSdk@0.11.0
+- pkg:nuget/CentroSoftware.SamWebApiSdk@0.13.1
 - pkg:nuget/CentroSoftware.SamWebApiSdk@0.2.0
 - pkg:nuget/CentroSoftware.SamWebApiSdk@0.3.0
 - pkg:nuget/CentroSoftware.SamWebApiSdk@0.3.1
