@@ -23,3 +23,5 @@
 - pkg:nuget/NosCore.Dao@4.0.1
 - pkg:nuget/NosCore.Dao@4.0.2
 - pkg:nuget/NosCore.Dao@4.0.3
+- pkg:nuget/NosCore.Dao@5.1.1
+- pkg:nuget/NosCore.Dao@6.2.1
