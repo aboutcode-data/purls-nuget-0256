@@ -1935,6 +1935,7 @@
 - pkg:nuget/Uno.WinUI.DevServer@6.8.0-dev.436
 - pkg:nuget/Uno.WinUI.DevServer@6.8.0-dev.437
 - pkg:nuget/Uno.WinUI.DevServer@6.8.0-dev.443
+- pkg:nuget/Uno.WinUI.DevServer@6.8.0-dev.449
 - pkg:nuget/Uno.WinUI.DevServer@6.8.0-dev.79
 - pkg:nuget/Uno.WinUI.DevServer@7.0.0-dev.1254
 - pkg:nuget/Uno.WinUI.DevServer@7.0.0-dev.1273
@@ -2039,5 +2040,6 @@
 - pkg:nuget/Uno.WinUI.DevServer@7.1.0-dev.645
 - pkg:nuget/Uno.WinUI.DevServer@7.1.0-dev.653
 - pkg:nuget/Uno.WinUI.DevServer@7.1.0-dev.677
+- pkg:nuget/Uno.WinUI.DevServer@7.1.0-dev.700
 - pkg:nuget/Uno.WinUI.DevServer@7.1.0-dev.75
 - pkg:nuget/Uno.WinUI.DevServer@7.1.0-dev.77
