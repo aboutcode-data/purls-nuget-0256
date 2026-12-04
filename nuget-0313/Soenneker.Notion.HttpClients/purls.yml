@@ -7,6 +7,10 @@
 - pkg:nuget/Soenneker.Notion.HttpClients@11.0.180
 - pkg:nuget/Soenneker.Notion.HttpClients@11.0.184
 - pkg:nuget/Soenneker.Notion.HttpClients@11.0.186
+- pkg:nuget/Soenneker.Notion.HttpClients@11.0.193
+- pkg:nuget/Soenneker.Notion.HttpClients@11.0.197
+- pkg:nuget/Soenneker.Notion.HttpClients@11.0.201
+- pkg:nuget/Soenneker.Notion.HttpClients@11.0.203
 - pkg:nuget/Soenneker.Notion.HttpClients@4.0.1
 - pkg:nuget/Soenneker.Notion.HttpClients@4.0.102
 - pkg:nuget/Soenneker.Notion.HttpClients@4.0.114

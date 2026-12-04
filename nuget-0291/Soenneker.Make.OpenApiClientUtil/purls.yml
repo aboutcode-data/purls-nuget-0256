@@ -13,6 +13,9 @@
 - pkg:nuget/Soenneker.Make.OpenApiClientUtil@11.0.304
 - pkg:nuget/Soenneker.Make.OpenApiClientUtil@11.0.307
 - pkg:nuget/Soenneker.Make.OpenApiClientUtil@11.0.309
+- pkg:nuget/Soenneker.Make.OpenApiClientUtil@11.0.316
+- pkg:nuget/Soenneker.Make.OpenApiClientUtil@11.0.325
+- pkg:nuget/Soenneker.Make.OpenApiClientUtil@11.0.327
 - pkg:nuget/Soenneker.Make.OpenApiClientUtil@4.0.106
 - pkg:nuget/Soenneker.Make.OpenApiClientUtil@4.0.123
 - pkg:nuget/Soenneker.Make.OpenApiClientUtil@4.0.14

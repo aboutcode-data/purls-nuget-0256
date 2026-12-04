@@ -11,6 +11,8 @@
 - pkg:nuget/Soenneker.Zendesk.OpenApiClientUtil@11.0.153
 - pkg:nuget/Soenneker.Zendesk.OpenApiClientUtil@11.0.158
 - pkg:nuget/Soenneker.Zendesk.OpenApiClientUtil@11.0.159
+- pkg:nuget/Soenneker.Zendesk.OpenApiClientUtil@11.0.169
+- pkg:nuget/Soenneker.Zendesk.OpenApiClientUtil@11.0.174
 - pkg:nuget/Soenneker.Zendesk.OpenApiClientUtil@4.0.103
 - pkg:nuget/Soenneker.Zendesk.OpenApiClientUtil@4.0.108
 - pkg:nuget/Soenneker.Zendesk.OpenApiClientUtil@4.0.16
