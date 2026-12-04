@@ -3507,4 +3507,8 @@
 - pkg:nuget/Uno.Foundation.Logging@7.1.0-dev.687
 - pkg:nuget/Uno.Foundation.Logging@7.1.0-dev.700
 - pkg:nuget/Uno.Foundation.Logging@7.1.0-dev.736
+- pkg:nuget/Uno.Foundation.Logging@7.1.0-dev.747
+- pkg:nuget/Uno.Foundation.Logging@7.1.0-dev.750
+- pkg:nuget/Uno.Foundation.Logging@7.1.0-dev.759
+- pkg:nuget/Uno.Foundation.Logging@7.1.0-dev.760
 - pkg:nuget/Uno.Foundation.Logging@7.1.0-dev.77
