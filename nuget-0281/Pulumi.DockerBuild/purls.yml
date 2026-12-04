@@ -228,3 +228,6 @@
 - pkg:nuget/Pulumi.DockerBuild@0.1.0-alpha.1794636384
 - pkg:nuget/Pulumi.DockerBuild@0.1.0-alpha.1794894950
 - pkg:nuget/Pulumi.DockerBuild@0.1.0-alpha.1795037590
+- pkg:nuget/Pulumi.DockerBuild@0.1.0-alpha.1796262892
+- pkg:nuget/Pulumi.DockerBuild@0.1.0-alpha.1796304699
+- pkg:nuget/Pulumi.DockerBuild@0.1.0-alpha.1796341602
