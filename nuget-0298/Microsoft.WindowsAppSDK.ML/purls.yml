@@ -6,3 +6,5 @@
 - pkg:nuget/Microsoft.WindowsAppSDK.ML@2.1.70
 - pkg:nuget/Microsoft.WindowsAppSDK.ML@2.1.75-experimental
 - pkg:nuget/Microsoft.WindowsAppSDK.ML@2.3.5-experimental
+- pkg:nuget/Microsoft.WindowsAppSDK.ML@2.7.0
+- pkg:nuget/Microsoft.WindowsAppSDK.ML@2.7.1-experimental
