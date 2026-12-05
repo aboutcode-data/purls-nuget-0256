@@ -2,6 +2,7 @@
 - pkg:nuget/Soenneker.Compression.Tar@11.0.139
 - pkg:nuget/Soenneker.Compression.Tar@11.0.140
 - pkg:nuget/Soenneker.Compression.Tar@11.0.145
+- pkg:nuget/Soenneker.Compression.Tar@11.0.147
 - pkg:nuget/Soenneker.Compression.Tar@3.0.1
 - pkg:nuget/Soenneker.Compression.Tar@3.0.10
 - pkg:nuget/Soenneker.Compression.Tar@3.0.2
