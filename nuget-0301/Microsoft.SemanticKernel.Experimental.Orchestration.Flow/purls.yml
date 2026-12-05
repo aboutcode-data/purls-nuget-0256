@@ -89,4 +89,5 @@
 - pkg:nuget/Microsoft.SemanticKernel.Experimental.Orchestration.Flow@1.70.0-alpha
 - pkg:nuget/Microsoft.SemanticKernel.Experimental.Orchestration.Flow@1.79.0-alpha
 - pkg:nuget/Microsoft.SemanticKernel.Experimental.Orchestration.Flow@1.8.0-alpha
+- pkg:nuget/Microsoft.SemanticKernel.Experimental.Orchestration.Flow@1.83.0-alpha
 - pkg:nuget/Microsoft.SemanticKernel.Experimental.Orchestration.Flow@1.9.0-alpha
