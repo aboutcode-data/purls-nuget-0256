@@ -106,5 +106,6 @@
 - pkg:nuget/Cratis.Arc.Testing@25.17.1
 - pkg:nuget/Cratis.Arc.Testing@25.17.2
 - pkg:nuget/Cratis.Arc.Testing@25.18.0
+- pkg:nuget/Cratis.Arc.Testing@25.20.1
 - pkg:nuget/Cratis.Arc.Testing@25.3.0
 - pkg:nuget/Cratis.Arc.Testing@25.8.4
