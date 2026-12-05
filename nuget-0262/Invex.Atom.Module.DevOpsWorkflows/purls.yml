@@ -5,3 +5,4 @@
 - pkg:nuget/Invex.Atom.Module.DevOpsWorkflows@5.1.0-rc.2
 - pkg:nuget/Invex.Atom.Module.DevOpsWorkflows@5.2.0
 - pkg:nuget/Invex.Atom.Module.DevOpsWorkflows@5.4.0-rc.5
+- pkg:nuget/Invex.Atom.Module.DevOpsWorkflows@6.1.0-rc.2
