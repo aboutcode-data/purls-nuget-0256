@@ -20,6 +20,9 @@
 - pkg:nuget/Credfeto.Orchestrator.Cmd@0.0.10.3855-main
 - pkg:nuget/Credfeto.Orchestrator.Cmd@0.0.10.3856-dotnet-orchestr
 - pkg:nuget/Credfeto.Orchestrator.Cmd@0.0.10.3877-pull-2148-merge
+- pkg:nuget/Credfeto.Orchestrator.Cmd@0.0.10.3885-linux-x64-only
+- pkg:nuget/Credfeto.Orchestrator.Cmd@0.0.10.3886-pull-2151-merge
+- pkg:nuget/Credfeto.Orchestrator.Cmd@0.0.10.3901-dotnet-orchestr
 - pkg:nuget/Credfeto.Orchestrator.Cmd@0.0.9.3421-main
 - pkg:nuget/Credfeto.Orchestrator.Cmd@0.0.9.3422-main
 - pkg:nuget/Credfeto.Orchestrator.Cmd@0.0.9.3423-pull-1954-merge
