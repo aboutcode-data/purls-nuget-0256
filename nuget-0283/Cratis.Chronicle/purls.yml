@@ -289,6 +289,8 @@
 - pkg:nuget/Cratis.Chronicle@19.209.0
 - pkg:nuget/Cratis.Chronicle@19.209.1
 - pkg:nuget/Cratis.Chronicle@19.21.1
+- pkg:nuget/Cratis.Chronicle@19.212.1
+- pkg:nuget/Cratis.Chronicle@19.212.9
 - pkg:nuget/Cratis.Chronicle@19.23.1
 - pkg:nuget/Cratis.Chronicle@19.24.1
 - pkg:nuget/Cratis.Chronicle@19.29.3
