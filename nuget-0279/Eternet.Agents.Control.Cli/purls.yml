@@ -41,3 +41,6 @@
 - pkg:nuget/Eternet.Agents.Control.Cli@5.2.55
 - pkg:nuget/Eternet.Agents.Control.Cli@5.2.6
 - pkg:nuget/Eternet.Agents.Control.Cli@5.2.61
+- pkg:nuget/Eternet.Agents.Control.Cli@5.2.73
+- pkg:nuget/Eternet.Agents.Control.Cli@5.2.80
+- pkg:nuget/Eternet.Agents.Control.Cli@5.2.81
