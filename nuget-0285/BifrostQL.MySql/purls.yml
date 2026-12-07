@@ -11,3 +11,5 @@
 - pkg:nuget/BifrostQL.MySql@0.4.456
 - pkg:nuget/BifrostQL.MySql@0.4.729
 - pkg:nuget/BifrostQL.MySql@0.4.867
+- pkg:nuget/BifrostQL.MySql@0.4.892
+- pkg:nuget/BifrostQL.MySql@0.4.916
