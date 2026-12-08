@@ -45,6 +45,16 @@
 - pkg:nuget/Credfeto.Orchestrator.Cmd@0.0.10.4012-accept-repo-inv
 - pkg:nuget/Credfeto.Orchestrator.Cmd@0.0.10.4023-dotnet-orchestr
 - pkg:nuget/Credfeto.Orchestrator.Cmd@0.0.10.4024-main
+- pkg:nuget/Credfeto.Orchestrator.Cmd@0.0.10.4042-project-status
+- pkg:nuget/Credfeto.Orchestrator.Cmd@0.0.10.4043-main
+- pkg:nuget/Credfeto.Orchestrator.Cmd@0.0.10.4044-hooks-git-rm-mv
+- pkg:nuget/Credfeto.Orchestrator.Cmd@0.0.10.4045-main
+- pkg:nuget/Credfeto.Orchestrator.Cmd@0.0.10.4047-force-push-guar
+- pkg:nuget/Credfeto.Orchestrator.Cmd@0.0.10.4048-hooks-git-rm-mv
+- pkg:nuget/Credfeto.Orchestrator.Cmd@0.0.10.4057-main
+- pkg:nuget/Credfeto.Orchestrator.Cmd@0.0.10.4059-force-push-guar
+- pkg:nuget/Credfeto.Orchestrator.Cmd@0.0.10.4060-hooks-git-rm-mv
+- pkg:nuget/Credfeto.Orchestrator.Cmd@0.0.10.4061-hooks-git-rm-mv
 - pkg:nuget/Credfeto.Orchestrator.Cmd@0.0.9.3421-main
 - pkg:nuget/Credfeto.Orchestrator.Cmd@0.0.9.3422-main
 - pkg:nuget/Credfeto.Orchestrator.Cmd@0.0.9.3423-pull-1954-merge
