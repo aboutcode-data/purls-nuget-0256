@@ -1,6 +1,7 @@
 - pkg:nuget/ZhileTime.Hope.AreaManagement.EntityFrameworkCore@11.0.0
 - pkg:nuget/ZhileTime.Hope.AreaManagement.EntityFrameworkCore@12.1.0
 - pkg:nuget/ZhileTime.Hope.AreaManagement.EntityFrameworkCore@13.1.0
+- pkg:nuget/ZhileTime.Hope.AreaManagement.EntityFrameworkCore@14.0.0
 - pkg:nuget/ZhileTime.Hope.AreaManagement.EntityFrameworkCore@3.5.0
 - pkg:nuget/ZhileTime.Hope.AreaManagement.EntityFrameworkCore@3.6.0
 - pkg:nuget/ZhileTime.Hope.AreaManagement.EntityFrameworkCore@3.6.1
