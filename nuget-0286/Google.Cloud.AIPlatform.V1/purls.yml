@@ -89,4 +89,5 @@
 - pkg:nuget/Google.Cloud.AIPlatform.V1@3.69.0
 - pkg:nuget/Google.Cloud.AIPlatform.V1@3.7.0
 - pkg:nuget/Google.Cloud.AIPlatform.V1@3.8.0
+- pkg:nuget/Google.Cloud.AIPlatform.V1@3.80.0
 - pkg:nuget/Google.Cloud.AIPlatform.V1@3.9.0
