@@ -40,6 +40,11 @@
 - pkg:nuget/Credfeto.Orchestrator.Cmd@0.0.10.4000-main
 - pkg:nuget/Credfeto.Orchestrator.Cmd@0.0.10.4001-main
 - pkg:nuget/Credfeto.Orchestrator.Cmd@0.0.10.4002-dotnet-orchestr
+- pkg:nuget/Credfeto.Orchestrator.Cmd@0.0.10.4008-accept-repo-inv
+- pkg:nuget/Credfeto.Orchestrator.Cmd@0.0.10.4011-main
+- pkg:nuget/Credfeto.Orchestrator.Cmd@0.0.10.4012-accept-repo-inv
+- pkg:nuget/Credfeto.Orchestrator.Cmd@0.0.10.4023-dotnet-orchestr
+- pkg:nuget/Credfeto.Orchestrator.Cmd@0.0.10.4024-main
 - pkg:nuget/Credfeto.Orchestrator.Cmd@0.0.9.3421-main
 - pkg:nuget/Credfeto.Orchestrator.Cmd@0.0.9.3422-main
 - pkg:nuget/Credfeto.Orchestrator.Cmd@0.0.9.3423-pull-1954-merge
