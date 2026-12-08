@@ -9,6 +9,8 @@
 - pkg:nuget/Eternet.Agents.Control.Cli.linux-musl-x64@5.0.6
 - pkg:nuget/Eternet.Agents.Control.Cli.linux-musl-x64@5.1.1
 - pkg:nuget/Eternet.Agents.Control.Cli.linux-musl-x64@5.2.0
+- pkg:nuget/Eternet.Agents.Control.Cli.linux-musl-x64@5.2.100
+- pkg:nuget/Eternet.Agents.Control.Cli.linux-musl-x64@5.2.102
 - pkg:nuget/Eternet.Agents.Control.Cli.linux-musl-x64@5.2.16
 - pkg:nuget/Eternet.Agents.Control.Cli.linux-musl-x64@5.2.2
 - pkg:nuget/Eternet.Agents.Control.Cli.linux-musl-x64@5.2.22
@@ -21,3 +23,6 @@
 - pkg:nuget/Eternet.Agents.Control.Cli.linux-musl-x64@5.2.73
 - pkg:nuget/Eternet.Agents.Control.Cli.linux-musl-x64@5.2.81
 - pkg:nuget/Eternet.Agents.Control.Cli.linux-musl-x64@5.2.85
+- pkg:nuget/Eternet.Agents.Control.Cli.linux-musl-x64@5.2.92
+- pkg:nuget/Eternet.Agents.Control.Cli.linux-musl-x64@5.2.95
+- pkg:nuget/Eternet.Agents.Control.Cli.linux-musl-x64@5.2.98
