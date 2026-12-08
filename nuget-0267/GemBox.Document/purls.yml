@@ -254,6 +254,7 @@
 - pkg:nuget/GemBox.Document@2026.11.110
 - pkg:nuget/GemBox.Document@2026.11.114
 - pkg:nuget/GemBox.Document@2026.12.102
+- pkg:nuget/GemBox.Document@2026.12.103
 - pkg:nuget/GemBox.Document@2026.2.110
 - pkg:nuget/GemBox.Document@2026.2.130
 - pkg:nuget/GemBox.Document@2026.3.103
