@@ -44,6 +44,8 @@
 - pkg:nuget/Pulumiverse.Acme@0.16.1-alpha.1777467893
 - pkg:nuget/Pulumiverse.Acme@0.18.0-alpha.1790333492
 - pkg:nuget/Pulumiverse.Acme@0.2.0
+- pkg:nuget/Pulumiverse.Acme@0.21.0
+- pkg:nuget/Pulumiverse.Acme@0.22.0
 - pkg:nuget/Pulumiverse.Acme@0.3.0
 - pkg:nuget/Pulumiverse.Acme@0.3.1
 - pkg:nuget/Pulumiverse.Acme@0.6.2
