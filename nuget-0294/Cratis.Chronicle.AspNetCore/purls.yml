@@ -280,6 +280,7 @@
 - pkg:nuget/Cratis.Chronicle.AspNetCore@19.212.3
 - pkg:nuget/Cratis.Chronicle.AspNetCore@19.212.9
 - pkg:nuget/Cratis.Chronicle.AspNetCore@19.216.0
+- pkg:nuget/Cratis.Chronicle.AspNetCore@19.223.4
 - pkg:nuget/Cratis.Chronicle.AspNetCore@19.23.1
 - pkg:nuget/Cratis.Chronicle.AspNetCore@19.24.1
 - pkg:nuget/Cratis.Chronicle.AspNetCore@19.29.3
