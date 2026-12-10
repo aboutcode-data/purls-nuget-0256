@@ -11,6 +11,7 @@
 - pkg:nuget/Soenneker.Azure.OpenAI.Client.Chat@11.0.1798
 - pkg:nuget/Soenneker.Azure.OpenAI.Client.Chat@11.0.1803
 - pkg:nuget/Soenneker.Azure.OpenAI.Client.Chat@11.0.1805
+- pkg:nuget/Soenneker.Azure.OpenAI.Client.Chat@11.0.1813
 - pkg:nuget/Soenneker.Azure.OpenAI.Client.Chat@2.1.1
 - pkg:nuget/Soenneker.Azure.OpenAI.Client.Chat@2.1.10
 - pkg:nuget/Soenneker.Azure.OpenAI.Client.Chat@2.1.100
