@@ -4,6 +4,7 @@
 - pkg:nuget/Enigmatry.Entry.TemplatingEngine.Fluid@10.3.0
 - pkg:nuget/Enigmatry.Entry.TemplatingEngine.Fluid@10.4.0
 - pkg:nuget/Enigmatry.Entry.TemplatingEngine.Fluid@10.6.0
+- pkg:nuget/Enigmatry.Entry.TemplatingEngine.Fluid@10.7.0
 - pkg:nuget/Enigmatry.Entry.TemplatingEngine.Fluid@3.2.1-preview.4
 - pkg:nuget/Enigmatry.Entry.TemplatingEngine.Fluid@3.3.0
 - pkg:nuget/Enigmatry.Entry.TemplatingEngine.Fluid@3.3.1
