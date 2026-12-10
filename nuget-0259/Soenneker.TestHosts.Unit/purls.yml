@@ -6,6 +6,7 @@
 - pkg:nuget/Soenneker.TestHosts.Unit@11.0.252
 - pkg:nuget/Soenneker.TestHosts.Unit@11.0.264
 - pkg:nuget/Soenneker.TestHosts.Unit@11.0.270
+- pkg:nuget/Soenneker.TestHosts.Unit@11.0.277
 - pkg:nuget/Soenneker.TestHosts.Unit@4.0.117
 - pkg:nuget/Soenneker.TestHosts.Unit@4.0.118
 - pkg:nuget/Soenneker.TestHosts.Unit@4.0.120
