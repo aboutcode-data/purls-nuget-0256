@@ -7,6 +7,7 @@
 - pkg:nuget/Soenneker.PostHog.HttpClients@11.0.177
 - pkg:nuget/Soenneker.PostHog.HttpClients@11.0.181
 - pkg:nuget/Soenneker.PostHog.HttpClients@11.0.187
+- pkg:nuget/Soenneker.PostHog.HttpClients@11.0.190
 - pkg:nuget/Soenneker.PostHog.HttpClients@4.0.10
 - pkg:nuget/Soenneker.PostHog.HttpClients@4.0.100
 - pkg:nuget/Soenneker.PostHog.HttpClients@4.0.101
