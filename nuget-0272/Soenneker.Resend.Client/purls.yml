@@ -10,6 +10,8 @@
 - pkg:nuget/Soenneker.Resend.Client@11.0.380
 - pkg:nuget/Soenneker.Resend.Client@11.0.381
 - pkg:nuget/Soenneker.Resend.Client@11.0.385
+- pkg:nuget/Soenneker.Resend.Client@11.0.387
+- pkg:nuget/Soenneker.Resend.Client@11.0.388
 - pkg:nuget/Soenneker.Resend.Client@3.0.1
 - pkg:nuget/Soenneker.Resend.Client@3.0.10
 - pkg:nuget/Soenneker.Resend.Client@3.0.11
