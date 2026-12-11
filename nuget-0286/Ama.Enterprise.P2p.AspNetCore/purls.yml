@@ -35,3 +35,6 @@
 - pkg:nuget/Ama.Enterprise.P2p.AspNetCore@0.2.261126-ci2039
 - pkg:nuget/Ama.Enterprise.P2p.AspNetCore@0.2.261127-ci1956
 - pkg:nuget/Ama.Enterprise.P2p.AspNetCore@0.2.261203-ci1509
+- pkg:nuget/Ama.Enterprise.P2p.AspNetCore@0.2.261209-ci1954
+- pkg:nuget/Ama.Enterprise.P2p.AspNetCore@0.2.261210-ci1953
+- pkg:nuget/Ama.Enterprise.P2p.AspNetCore@0.2.261210-ci2002
