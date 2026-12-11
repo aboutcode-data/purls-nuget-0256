@@ -14,6 +14,7 @@
 - pkg:nuget/Soenneker.WorkOs.HttpClients@11.0.201
 - pkg:nuget/Soenneker.WorkOs.HttpClients@11.0.208
 - pkg:nuget/Soenneker.WorkOs.HttpClients@11.0.209
+- pkg:nuget/Soenneker.WorkOs.HttpClients@11.0.212
 - pkg:nuget/Soenneker.WorkOs.HttpClients@4.0.100
 - pkg:nuget/Soenneker.WorkOs.HttpClients@4.0.109
 - pkg:nuget/Soenneker.WorkOs.HttpClients@4.0.112
