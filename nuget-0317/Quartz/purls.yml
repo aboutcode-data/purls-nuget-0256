@@ -76,6 +76,7 @@
 - pkg:nuget/Quartz@4.0.0-rc.1
 - pkg:nuget/Quartz@4.0.0-rc.2
 - pkg:nuget/Quartz@4.1.1
+- pkg:nuget/Quartz@4.10.0
 - pkg:nuget/Quartz@4.2.0
 - pkg:nuget/Quartz@4.3.0
 - pkg:nuget/Quartz@4.5.0
