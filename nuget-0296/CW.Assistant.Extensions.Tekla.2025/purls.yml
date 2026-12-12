@@ -279,6 +279,8 @@
 - pkg:nuget/CW.Assistant.Extensions.Tekla.2025@26.12.0-PullRequest1671.191.68352
 - pkg:nuget/CW.Assistant.Extensions.Tekla.2025@26.12.0-PullRequest1674.173.68312
 - pkg:nuget/CW.Assistant.Extensions.Tekla.2025@26.12.0-PullRequest1724.195.68420
+- pkg:nuget/CW.Assistant.Extensions.Tekla.2025@26.12.0-PullRequest1880.272.68807
+- pkg:nuget/CW.Assistant.Extensions.Tekla.2025@26.12.0-PullRequest1882.274.68831
 - pkg:nuget/CW.Assistant.Extensions.Tekla.2025@26.12.0-PullRequest702.9.67464
 - pkg:nuget/CW.Assistant.Extensions.Tekla.2025@26.12.0-PullRequest702.9.67482
 - pkg:nuget/CW.Assistant.Extensions.Tekla.2025@26.12.0-PullRequest853.485.67790
@@ -301,6 +303,7 @@
 - pkg:nuget/CW.Assistant.Extensions.Tekla.2025@26.13.0-PullRequest1269.56.68579
 - pkg:nuget/CW.Assistant.Extensions.Tekla.2025@26.13.0-PullRequest1630.159.68488
 - pkg:nuget/CW.Assistant.Extensions.Tekla.2025@26.13.0-PullRequest1630.169.68634
+- pkg:nuget/CW.Assistant.Extensions.Tekla.2025@26.13.0-PullRequest1648.48.68779
 - pkg:nuget/CW.Assistant.Extensions.Tekla.2025@26.13.0-PullRequest1662.16.68421
 - pkg:nuget/CW.Assistant.Extensions.Tekla.2025@26.13.0-PullRequest1729.13.68440
 - pkg:nuget/CW.Assistant.Extensions.Tekla.2025@26.13.0-PullRequest1730.13.68439
@@ -328,8 +331,12 @@
 - pkg:nuget/CW.Assistant.Extensions.Tekla.2025@26.13.0-PullRequest1850.15.68660
 - pkg:nuget/CW.Assistant.Extensions.Tekla.2025@26.13.0-PullRequest1857.2.68694
 - pkg:nuget/CW.Assistant.Extensions.Tekla.2025@26.13.0-PullRequest1858.2.68697
+- pkg:nuget/CW.Assistant.Extensions.Tekla.2025@26.13.0-PullRequest1868.30.68782
 - pkg:nuget/CW.Assistant.Extensions.Tekla.2025@26.13.0-PullRequest1869.25.68763
+- pkg:nuget/CW.Assistant.Extensions.Tekla.2025@26.13.0-PullRequest1872.29.68777
+- pkg:nuget/CW.Assistant.Extensions.Tekla.2025@26.13.0-PullRequest1881.27.68810
 - pkg:nuget/CW.Assistant.Extensions.Tekla.2025@26.13.0-PullRequest853.616.68581
 - pkg:nuget/CW.Assistant.Extensions.Tekla.2025@26.13.0-alpha.14.68696
 - pkg:nuget/CW.Assistant.Extensions.Tekla.2025@26.13.0-alpha.28.68502
 - pkg:nuget/CW.Assistant.Extensions.Tekla.2025@26.13.0-alpha.4.68571
+- pkg:nuget/CW.Assistant.Extensions.Tekla.2025@26.13.0-sbom-tools.1.68778
