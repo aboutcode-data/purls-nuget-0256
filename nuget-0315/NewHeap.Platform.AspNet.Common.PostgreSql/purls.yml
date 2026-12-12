@@ -5,6 +5,7 @@
 - pkg:nuget/NewHeap.Platform.AspNet.Common.PostgreSql@37.0.0
 - pkg:nuget/NewHeap.Platform.AspNet.Common.PostgreSql@39.3.1
 - pkg:nuget/NewHeap.Platform.AspNet.Common.PostgreSql@40.0.0
+- pkg:nuget/NewHeap.Platform.AspNet.Common.PostgreSql@41.1.0
 - pkg:nuget/NewHeap.Platform.AspNet.Common.PostgreSql@7.0.0
 - pkg:nuget/NewHeap.Platform.AspNet.Common.PostgreSql@7.1.0
 - pkg:nuget/NewHeap.Platform.AspNet.Common.PostgreSql@7.2.0
