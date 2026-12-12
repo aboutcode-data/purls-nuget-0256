@@ -219,3 +219,4 @@
 - pkg:nuget/TUnit.Templates@1.9.81
 - pkg:nuget/TUnit.Templates@1.9.85
 - pkg:nuget/TUnit.Templates@1.90.3
+- pkg:nuget/TUnit.Templates@1.91.1
