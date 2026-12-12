@@ -149,3 +149,5 @@
 - pkg:nuget/DotNetCore.Services@20.23.0
 - pkg:nuget/DotNetCore.Services@20.26.0
 - pkg:nuget/DotNetCore.Services@20.27.0
+- pkg:nuget/DotNetCore.Services@21.0.0
+- pkg:nuget/DotNetCore.Services@21.1.0

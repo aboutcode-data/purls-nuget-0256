@@ -344,6 +344,8 @@
 - pkg:nuget/DotNetCore.Extensions@20.23.0
 - pkg:nuget/DotNetCore.Extensions@20.26.0
 - pkg:nuget/DotNetCore.Extensions@20.27.0
+- pkg:nuget/DotNetCore.Extensions@21.0.0
+- pkg:nuget/DotNetCore.Extensions@21.1.0
 - pkg:nuget/DotNetCore.Extensions@3.0.0
 - pkg:nuget/DotNetCore.Extensions@5.0.0
 - pkg:nuget/DotNetCore.Extensions@5.2.0
