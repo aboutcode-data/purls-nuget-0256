@@ -33,3 +33,5 @@
 - pkg:nuget/Eternet.TestPlanner.Build@2.8.29
 - pkg:nuget/Eternet.TestPlanner.Build@2.8.35
 - pkg:nuget/Eternet.TestPlanner.Build@2.8.40
+- pkg:nuget/Eternet.TestPlanner.Build@2.8.43
+- pkg:nuget/Eternet.TestPlanner.Build@2.8.44
