@@ -9,6 +9,7 @@
 - pkg:nuget/Soenneker.Sixtyfour.HttpClients@11.0.193
 - pkg:nuget/Soenneker.Sixtyfour.HttpClients@11.0.194
 - pkg:nuget/Soenneker.Sixtyfour.HttpClients@11.0.199
+- pkg:nuget/Soenneker.Sixtyfour.HttpClients@11.0.209
 - pkg:nuget/Soenneker.Sixtyfour.HttpClients@4.0.100
 - pkg:nuget/Soenneker.Sixtyfour.HttpClients@4.0.104
 - pkg:nuget/Soenneker.Sixtyfour.HttpClients@4.0.108
