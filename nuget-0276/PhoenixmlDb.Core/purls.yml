@@ -1,1 +1,6 @@
 - pkg:nuget/PhoenixmlDb.Core@1.0.29
+- pkg:nuget/PhoenixmlDb.Core@1.1.9
+- pkg:nuget/PhoenixmlDb.Core@2.3.0
+- pkg:nuget/PhoenixmlDb.Core@2.5.0
+- pkg:nuget/PhoenixmlDb.Core@2.6.2
+- pkg:nuget/PhoenixmlDb.Core@2.8.1
