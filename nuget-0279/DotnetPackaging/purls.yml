@@ -38,6 +38,7 @@
 - pkg:nuget/DotnetPackaging@10.1.32
 - pkg:nuget/DotnetPackaging@10.1.40
 - pkg:nuget/DotnetPackaging@10.1.51
+- pkg:nuget/DotnetPackaging@11.0.2
 - pkg:nuget/DotnetPackaging@2.0.0
 - pkg:nuget/DotnetPackaging@2.0.1
 - pkg:nuget/DotnetPackaging@2.0.10
