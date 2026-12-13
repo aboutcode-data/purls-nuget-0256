@@ -76,6 +76,14 @@
 - pkg:nuget/Credfeto.Orchestrator.Cmd@0.0.10.4196-deny-raw-git-re
 - pkg:nuget/Credfeto.Orchestrator.Cmd@0.0.10.4197-pull-2243-merge
 - pkg:nuget/Credfeto.Orchestrator.Cmd@0.0.10.4198-deny-raw-git-re
+- pkg:nuget/Credfeto.Orchestrator.Cmd@0.0.10.4207-pull-2244-merge
+- pkg:nuget/Credfeto.Orchestrator.Cmd@0.0.10.4208-dotnet-orchestr
+- pkg:nuget/Credfeto.Orchestrator.Cmd@0.0.10.4215-main
+- pkg:nuget/Credfeto.Orchestrator.Cmd@0.0.10.4216-dotnet-orchestr
+- pkg:nuget/Credfeto.Orchestrator.Cmd@0.0.10.4230-dotnet-orchestr
+- pkg:nuget/Credfeto.Orchestrator.Cmd@0.0.10.4231-dotnet-orchestr
+- pkg:nuget/Credfeto.Orchestrator.Cmd@0.0.10.4236-dotnet-orchestr
+- pkg:nuget/Credfeto.Orchestrator.Cmd@0.0.10.4237-pull-2255-merge
 - pkg:nuget/Credfeto.Orchestrator.Cmd@0.0.9.3421-main
 - pkg:nuget/Credfeto.Orchestrator.Cmd@0.0.9.3422-main
 - pkg:nuget/Credfeto.Orchestrator.Cmd@0.0.9.3423-pull-1954-merge
