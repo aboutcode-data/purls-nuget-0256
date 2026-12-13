@@ -9,6 +9,7 @@
 - pkg:nuget/Soenneker.Deduplication.Bounded.Registry@11.0.218
 - pkg:nuget/Soenneker.Deduplication.Bounded.Registry@11.0.219
 - pkg:nuget/Soenneker.Deduplication.Bounded.Registry@11.0.230
+- pkg:nuget/Soenneker.Deduplication.Bounded.Registry@11.0.238
 - pkg:nuget/Soenneker.Deduplication.Bounded.Registry@4.0.10
 - pkg:nuget/Soenneker.Deduplication.Bounded.Registry@4.0.116
 - pkg:nuget/Soenneker.Deduplication.Bounded.Registry@4.0.12
