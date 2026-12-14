@@ -19,6 +19,10 @@
 - pkg:nuget/Soenneker.Validators.ZipCode.Exists@11.0.2771
 - pkg:nuget/Soenneker.Validators.ZipCode.Exists@11.0.2784
 - pkg:nuget/Soenneker.Validators.ZipCode.Exists@11.0.2789
+- pkg:nuget/Soenneker.Validators.ZipCode.Exists@11.0.2791
+- pkg:nuget/Soenneker.Validators.ZipCode.Exists@11.0.2792
+- pkg:nuget/Soenneker.Validators.ZipCode.Exists@11.0.2793
+- pkg:nuget/Soenneker.Validators.ZipCode.Exists@11.0.2795
 - pkg:nuget/Soenneker.Validators.ZipCode.Exists@2.1.1
 - pkg:nuget/Soenneker.Validators.ZipCode.Exists@2.1.10
 - pkg:nuget/Soenneker.Validators.ZipCode.Exists@2.1.100
