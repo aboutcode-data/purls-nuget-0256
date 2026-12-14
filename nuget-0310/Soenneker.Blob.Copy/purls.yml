@@ -89,6 +89,8 @@
 - pkg:nuget/Soenneker.Blob.Copy@11.0.1143
 - pkg:nuget/Soenneker.Blob.Copy@11.0.1145
 - pkg:nuget/Soenneker.Blob.Copy@11.0.1155
+- pkg:nuget/Soenneker.Blob.Copy@11.0.1158
+- pkg:nuget/Soenneker.Blob.Copy@11.0.1159
 - pkg:nuget/Soenneker.Blob.Copy@2.0.1
 - pkg:nuget/Soenneker.Blob.Copy@2.0.2
 - pkg:nuget/Soenneker.Blob.Copy@2.0.3
