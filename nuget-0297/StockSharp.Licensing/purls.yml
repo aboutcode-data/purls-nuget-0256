@@ -134,6 +134,8 @@
 - pkg:nuget/StockSharp.Licensing@5.0.227
 - pkg:nuget/StockSharp.Licensing@5.0.229
 - pkg:nuget/StockSharp.Licensing@5.0.23
+- pkg:nuget/StockSharp.Licensing@5.0.232
+- pkg:nuget/StockSharp.Licensing@5.0.233
 - pkg:nuget/StockSharp.Licensing@5.0.24
 - pkg:nuget/StockSharp.Licensing@5.0.25
 - pkg:nuget/StockSharp.Licensing@5.0.26
