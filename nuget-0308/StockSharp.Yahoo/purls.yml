@@ -110,6 +110,7 @@
 - pkg:nuget/StockSharp.Yahoo@5.0.197
 - pkg:nuget/StockSharp.Yahoo@5.0.2
 - pkg:nuget/StockSharp.Yahoo@5.0.20
+- pkg:nuget/StockSharp.Yahoo@5.0.202
 - pkg:nuget/StockSharp.Yahoo@5.0.21
 - pkg:nuget/StockSharp.Yahoo@5.0.22
 - pkg:nuget/StockSharp.Yahoo@5.0.23
