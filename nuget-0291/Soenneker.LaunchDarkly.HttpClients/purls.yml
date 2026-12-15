@@ -5,6 +5,11 @@
 - pkg:nuget/Soenneker.LaunchDarkly.HttpClients@11.0.122
 - pkg:nuget/Soenneker.LaunchDarkly.HttpClients@11.0.128
 - pkg:nuget/Soenneker.LaunchDarkly.HttpClients@11.0.129
+- pkg:nuget/Soenneker.LaunchDarkly.HttpClients@11.0.143
+- pkg:nuget/Soenneker.LaunchDarkly.HttpClients@11.0.145
+- pkg:nuget/Soenneker.LaunchDarkly.HttpClients@11.0.146
+- pkg:nuget/Soenneker.LaunchDarkly.HttpClients@11.0.148
+- pkg:nuget/Soenneker.LaunchDarkly.HttpClients@11.0.149
 - pkg:nuget/Soenneker.LaunchDarkly.HttpClients@11.0.85
 - pkg:nuget/Soenneker.LaunchDarkly.HttpClients@11.0.86
 - pkg:nuget/Soenneker.LaunchDarkly.HttpClients@11.0.91
