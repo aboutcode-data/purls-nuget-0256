@@ -1,1 +1,2 @@
 - pkg:nuget/Transferetto.AzureBlob@2.0.2
+- pkg:nuget/Transferetto.AzureBlob@2.0.5
