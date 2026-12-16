@@ -2,6 +2,7 @@
 - pkg:nuget/Soenneker.Figma.OpenApiClient@11.0.39
 - pkg:nuget/Soenneker.Figma.OpenApiClient@11.0.46
 - pkg:nuget/Soenneker.Figma.OpenApiClient@11.0.54
+- pkg:nuget/Soenneker.Figma.OpenApiClient@11.0.57
 - pkg:nuget/Soenneker.Figma.OpenApiClient@4.0.11
 - pkg:nuget/Soenneker.Figma.OpenApiClient@4.0.14
 - pkg:nuget/Soenneker.Figma.OpenApiClient@4.0.15
