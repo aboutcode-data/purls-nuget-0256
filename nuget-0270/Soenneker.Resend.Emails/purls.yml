@@ -15,6 +15,7 @@
 - pkg:nuget/Soenneker.Resend.Emails@11.0.469
 - pkg:nuget/Soenneker.Resend.Emails@11.0.471
 - pkg:nuget/Soenneker.Resend.Emails@11.0.475
+- pkg:nuget/Soenneker.Resend.Emails@11.0.487
 - pkg:nuget/Soenneker.Resend.Emails@3.0.1
 - pkg:nuget/Soenneker.Resend.Emails@3.0.10
 - pkg:nuget/Soenneker.Resend.Emails@3.0.11
