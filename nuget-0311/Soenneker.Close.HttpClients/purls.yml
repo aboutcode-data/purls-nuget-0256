@@ -12,6 +12,7 @@
 - pkg:nuget/Soenneker.Close.HttpClients@11.0.160
 - pkg:nuget/Soenneker.Close.HttpClients@11.0.166
 - pkg:nuget/Soenneker.Close.HttpClients@11.0.170
+- pkg:nuget/Soenneker.Close.HttpClients@11.0.171
 - pkg:nuget/Soenneker.Close.HttpClients@4.0.102
 - pkg:nuget/Soenneker.Close.HttpClients@4.0.105
 - pkg:nuget/Soenneker.Close.HttpClients@4.0.24
