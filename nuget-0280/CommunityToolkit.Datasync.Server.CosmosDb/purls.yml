@@ -1,4 +1,5 @@
 - pkg:nuget/CommunityToolkit.Datasync.Server.CosmosDb@10.1.0
+- pkg:nuget/CommunityToolkit.Datasync.Server.CosmosDb@11.0.0
 - pkg:nuget/CommunityToolkit.Datasync.Server.CosmosDb@9.0.1
 - pkg:nuget/CommunityToolkit.Datasync.Server.CosmosDb@9.0.2
 - pkg:nuget/CommunityToolkit.Datasync.Server.CosmosDb@9.0.3
