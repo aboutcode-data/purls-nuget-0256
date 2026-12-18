@@ -338,3 +338,4 @@
 - pkg:nuget/DotNetCore.Results@20.27.0
 - pkg:nuget/DotNetCore.Results@21.0.0
 - pkg:nuget/DotNetCore.Results@21.1.0
+- pkg:nuget/DotNetCore.Results@22.0.0
