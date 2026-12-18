@@ -116,6 +116,8 @@
 - pkg:nuget/Credfeto.Orchestrator.Cmd@0.0.10.4363-pull-2281-merge
 - pkg:nuget/Credfeto.Orchestrator.Cmd@0.0.10.4364-main
 - pkg:nuget/Credfeto.Orchestrator.Cmd@0.0.10.4374-main
+- pkg:nuget/Credfeto.Orchestrator.Cmd@0.0.10.4377-main
+- pkg:nuget/Credfeto.Orchestrator.Cmd@0.0.10.4380-main
 - pkg:nuget/Credfeto.Orchestrator.Cmd@0.0.9.3421-main
 - pkg:nuget/Credfeto.Orchestrator.Cmd@0.0.9.3422-main
 - pkg:nuget/Credfeto.Orchestrator.Cmd@0.0.9.3423-pull-1954-merge
