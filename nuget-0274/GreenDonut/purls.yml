@@ -1597,6 +1597,7 @@
 - pkg:nuget/GreenDonut@16.8.0-p.4
 - pkg:nuget/GreenDonut@16.8.0-p.8
 - pkg:nuget/GreenDonut@16.8.0-p.9
+- pkg:nuget/GreenDonut@16.8.3
 - pkg:nuget/GreenDonut@16.8.3-p.1
 - pkg:nuget/GreenDonut@2.0.0
 - pkg:nuget/GreenDonut@2.0.0-preview.1
