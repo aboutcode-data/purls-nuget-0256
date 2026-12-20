@@ -6,3 +6,4 @@
 - pkg:nuget/Epistola.Contract.Client@2.0.0-beta.1
 - pkg:nuget/Epistola.Contract.Client@2.0.0-beta.2
 - pkg:nuget/Epistola.Contract.Client@2.0.0-beta.3
+- pkg:nuget/Epistola.Contract.Client@2.2.0-rc.1
