@@ -21,6 +21,7 @@
 - pkg:nuget/Eternet.Agents.Control.Cli.linux-arm64@5.2.151
 - pkg:nuget/Eternet.Agents.Control.Cli.linux-arm64@5.2.152
 - pkg:nuget/Eternet.Agents.Control.Cli.linux-arm64@5.2.16
+- pkg:nuget/Eternet.Agents.Control.Cli.linux-arm64@5.2.163
 - pkg:nuget/Eternet.Agents.Control.Cli.linux-arm64@5.2.2
 - pkg:nuget/Eternet.Agents.Control.Cli.linux-arm64@5.2.22
 - pkg:nuget/Eternet.Agents.Control.Cli.linux-arm64@5.2.31
