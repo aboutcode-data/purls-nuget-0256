@@ -99,3 +99,5 @@
 - pkg:nuget/Ossa.TestFramework.Core@1.4.0
 - pkg:nuget/Ossa.TestFramework.Core@1.5.0
 - pkg:nuget/Ossa.TestFramework.Core@1.6.1
+- pkg:nuget/Ossa.TestFramework.Core@1.8.0
+- pkg:nuget/Ossa.TestFramework.Core@1.8.0-beta0001
