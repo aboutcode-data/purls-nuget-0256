@@ -509,3 +509,4 @@
 - pkg:nuget/Regula.FaceSDK.WebClient@8.6.944-nightly
 - pkg:nuget/Regula.FaceSDK.WebClient@8.6.947-nightly
 - pkg:nuget/Regula.FaceSDK.WebClient@8.6.950-rc
+- pkg:nuget/Regula.FaceSDK.WebClient@8.6.964-rc
