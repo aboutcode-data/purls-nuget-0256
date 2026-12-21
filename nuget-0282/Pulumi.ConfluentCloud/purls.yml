@@ -580,3 +580,4 @@
 - pkg:nuget/Pulumi.ConfluentCloud@2.93.0-alpha.1796795157
 - pkg:nuget/Pulumi.ConfluentCloud@2.93.0-alpha.1797002644
 - pkg:nuget/Pulumi.ConfluentCloud@2.94.0-alpha.1797572590
+- pkg:nuget/Pulumi.ConfluentCloud@2.94.0-alpha.1797831746
