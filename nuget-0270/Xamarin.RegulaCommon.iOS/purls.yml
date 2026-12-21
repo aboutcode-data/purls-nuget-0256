@@ -407,6 +407,7 @@
 - pkg:nuget/Xamarin.RegulaCommon.iOS@9.11.3162-rc
 - pkg:nuget/Xamarin.RegulaCommon.iOS@9.12.3152-nightly
 - pkg:nuget/Xamarin.RegulaCommon.iOS@9.12.3155-nightly
+- pkg:nuget/Xamarin.RegulaCommon.iOS@9.12.3191-rc
 - pkg:nuget/Xamarin.RegulaCommon.iOS@9.2.1941-nightly
 - pkg:nuget/Xamarin.RegulaCommon.iOS@9.2.2028-rc
 - pkg:nuget/Xamarin.RegulaCommon.iOS@9.2.2049-rc
