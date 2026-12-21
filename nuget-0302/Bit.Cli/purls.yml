@@ -12,3 +12,4 @@
 - pkg:nuget/Bit.Cli@11.1.0
 - pkg:nuget/Bit.Cli@11.2.0
 - pkg:nuget/Bit.Cli@11.2.0-pre-02
+- pkg:nuget/Bit.Cli@11.3.0-pre-01
