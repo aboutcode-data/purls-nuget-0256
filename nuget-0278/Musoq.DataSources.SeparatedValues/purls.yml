@@ -2,6 +2,7 @@
 - pkg:nuget/Musoq.DataSources.SeparatedValues@11.0.1-alpha.1
 - pkg:nuget/Musoq.DataSources.SeparatedValues@11.0.10
 - pkg:nuget/Musoq.DataSources.SeparatedValues@11.0.12
+- pkg:nuget/Musoq.DataSources.SeparatedValues@11.0.13
 - pkg:nuget/Musoq.DataSources.SeparatedValues@2.0.0
 - pkg:nuget/Musoq.DataSources.SeparatedValues@3.0.0
 - pkg:nuget/Musoq.DataSources.SeparatedValues@4.0.0
