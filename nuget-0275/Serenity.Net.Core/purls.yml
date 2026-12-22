@@ -3,6 +3,7 @@
 - pkg:nuget/Serenity.Net.Core@10.14.0
 - pkg:nuget/Serenity.Net.Core@10.16.1
 - pkg:nuget/Serenity.Net.Core@10.17.0
+- pkg:nuget/Serenity.Net.Core@10.19.0
 - pkg:nuget/Serenity.Net.Core@10.2.3
 - pkg:nuget/Serenity.Net.Core@10.2.7
 - pkg:nuget/Serenity.Net.Core@10.3.2
