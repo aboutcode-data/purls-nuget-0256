@@ -9,3 +9,5 @@
 - pkg:nuget/CodeAlta.Tui.linux-musl-x64@3.3.1
 - pkg:nuget/CodeAlta.Tui.linux-musl-x64@4.2.0
 - pkg:nuget/CodeAlta.Tui.linux-musl-x64@5.0.0
+- pkg:nuget/CodeAlta.Tui.linux-musl-x64@5.4.0
+- pkg:nuget/CodeAlta.Tui.linux-musl-x64@5.4.1
