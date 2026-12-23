@@ -17,6 +17,7 @@
 - pkg:nuget/Soenneker.GeoNames.Cities500.Lookup@11.0.287
 - pkg:nuget/Soenneker.GeoNames.Cities500.Lookup@11.0.295
 - pkg:nuget/Soenneker.GeoNames.Cities500.Lookup@11.0.302
+- pkg:nuget/Soenneker.GeoNames.Cities500.Lookup@11.0.315
 - pkg:nuget/Soenneker.GeoNames.Cities500.Lookup@4.0.115
 - pkg:nuget/Soenneker.GeoNames.Cities500.Lookup@4.0.123
 - pkg:nuget/Soenneker.GeoNames.Cities500.Lookup@4.0.125
