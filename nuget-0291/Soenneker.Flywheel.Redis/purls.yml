@@ -57,6 +57,7 @@
 - pkg:nuget/Soenneker.Flywheel.Redis@11.0.760
 - pkg:nuget/Soenneker.Flywheel.Redis@11.0.777
 - pkg:nuget/Soenneker.Flywheel.Redis@11.0.779
+- pkg:nuget/Soenneker.Flywheel.Redis@11.0.785
 - pkg:nuget/Soenneker.Flywheel.Redis@4.0.10
 - pkg:nuget/Soenneker.Flywheel.Redis@5.0.103
 - pkg:nuget/Soenneker.Flywheel.Redis@5.0.106
