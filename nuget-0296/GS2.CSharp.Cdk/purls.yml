@@ -138,5 +138,6 @@
 - pkg:nuget/GS2.CSharp.Cdk@2026.11.16
 - pkg:nuget/GS2.CSharp.Cdk@2026.11.2
 - pkg:nuget/GS2.CSharp.Cdk@2026.12.15
+- pkg:nuget/GS2.CSharp.Cdk@2026.12.22
 - pkg:nuget/GS2.CSharp.Cdk@2026.12.6
 - pkg:nuget/GS2.CSharp.Cdk@2026.8.1
