@@ -17,6 +17,7 @@
 - pkg:nuget/Soenneker.Vercel.OpenApiClientUtil@11.0.403
 - pkg:nuget/Soenneker.Vercel.OpenApiClientUtil@11.0.404
 - pkg:nuget/Soenneker.Vercel.OpenApiClientUtil@11.0.407
+- pkg:nuget/Soenneker.Vercel.OpenApiClientUtil@11.0.411
 - pkg:nuget/Soenneker.Vercel.OpenApiClientUtil@4.0.10
 - pkg:nuget/Soenneker.Vercel.OpenApiClientUtil@4.0.11
 - pkg:nuget/Soenneker.Vercel.OpenApiClientUtil@4.0.114
