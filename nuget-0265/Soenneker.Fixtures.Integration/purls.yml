@@ -22,6 +22,7 @@
 - pkg:nuget/Soenneker.Fixtures.Integration@11.0.908
 - pkg:nuget/Soenneker.Fixtures.Integration@11.0.910
 - pkg:nuget/Soenneker.Fixtures.Integration@11.0.911
+- pkg:nuget/Soenneker.Fixtures.Integration@11.0.928
 - pkg:nuget/Soenneker.Fixtures.Integration@3.0.1
 - pkg:nuget/Soenneker.Fixtures.Integration@3.0.10
 - pkg:nuget/Soenneker.Fixtures.Integration@3.0.100
