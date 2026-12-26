@@ -3,6 +3,7 @@
 - pkg:nuget/Tharga.MongoDB.Blazor@2.18.1
 - pkg:nuget/Tharga.MongoDB.Blazor@2.18.2
 - pkg:nuget/Tharga.MongoDB.Blazor@2.24.0
+- pkg:nuget/Tharga.MongoDB.Blazor@2.26.0
 - pkg:nuget/Tharga.MongoDB.Blazor@2.8.5-pre.12
 - pkg:nuget/Tharga.MongoDB.Blazor@2.8.5-pre.2
 - pkg:nuget/Tharga.MongoDB.Blazor@2.9.1
