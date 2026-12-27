@@ -8,3 +8,5 @@
 - pkg:nuget/DataGateMonitor.SharedModels@1.0.68
 - pkg:nuget/DataGateMonitor.SharedModels@1.0.82
 - pkg:nuget/DataGateMonitor.SharedModels@1.0.84
+- pkg:nuget/DataGateMonitor.SharedModels@1.0.94
+- pkg:nuget/DataGateMonitor.SharedModels@1.0.95
