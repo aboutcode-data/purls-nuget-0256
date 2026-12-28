@@ -2,6 +2,7 @@
 - pkg:nuget/DNTFrameworkCoreTemplateAPI@1.0.3
 - pkg:nuget/DNTFrameworkCoreTemplateAPI@1.0.4
 - pkg:nuget/DNTFrameworkCoreTemplateAPI@1.0.5
+- pkg:nuget/DNTFrameworkCoreTemplateAPI@11.0.0
 - pkg:nuget/DNTFrameworkCoreTemplateAPI@2.0.0
 - pkg:nuget/DNTFrameworkCoreTemplateAPI@3.0.0
 - pkg:nuget/DNTFrameworkCoreTemplateAPI@3.6.1
