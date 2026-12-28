@@ -30,4 +30,5 @@
 - pkg:nuget/Meshagent.Api@0.6.2
 - pkg:nuget/Meshagent.Api@0.6.7
 - pkg:nuget/Meshagent.Api@0.6.9
+- pkg:nuget/Meshagent.Api@0.63.0
 - pkg:nuget/Meshagent.Api@0.8.3
