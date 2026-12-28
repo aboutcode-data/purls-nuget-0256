@@ -78,6 +78,7 @@
 - pkg:nuget/StockSharp.Installer.UI@5.0.163
 - pkg:nuget/StockSharp.Installer.UI@5.0.164
 - pkg:nuget/StockSharp.Installer.UI@5.0.167
+- pkg:nuget/StockSharp.Installer.UI@5.0.168
 - pkg:nuget/StockSharp.Installer.UI@5.0.17
 - pkg:nuget/StockSharp.Installer.UI@5.0.18
 - pkg:nuget/StockSharp.Installer.UI@5.0.19
