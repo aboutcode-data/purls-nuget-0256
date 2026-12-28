@@ -12,6 +12,7 @@
 - pkg:nuget/Cratis.Showrunner.Operations@5.14.2
 - pkg:nuget/Cratis.Showrunner.Operations@5.15.0
 - pkg:nuget/Cratis.Showrunner.Operations@5.18.0
+- pkg:nuget/Cratis.Showrunner.Operations@5.31.0
 - pkg:nuget/Cratis.Showrunner.Operations@5.4.0
 - pkg:nuget/Cratis.Showrunner.Operations@5.5.0
 - pkg:nuget/Cratis.Showrunner.Operations@5.9.1
