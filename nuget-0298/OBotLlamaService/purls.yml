@@ -63,5 +63,6 @@
 - pkg:nuget/OBotLlamaService@27.0.22
 - pkg:nuget/OBotLlamaService@27.0.26
 - pkg:nuget/OBotLlamaService@27.0.3
+- pkg:nuget/OBotLlamaService@27.0.33
 - pkg:nuget/OBotLlamaService@27.0.5
 - pkg:nuget/OBotLlamaService@27.0.9
