@@ -7,6 +7,15 @@
 - pkg:nuget/Soenneker.Composio.OpenApiClientUtil@11.0.312
 - pkg:nuget/Soenneker.Composio.OpenApiClientUtil@11.0.314
 - pkg:nuget/Soenneker.Composio.OpenApiClientUtil@11.0.322
+- pkg:nuget/Soenneker.Composio.OpenApiClientUtil@11.0.324
+- pkg:nuget/Soenneker.Composio.OpenApiClientUtil@11.0.331
+- pkg:nuget/Soenneker.Composio.OpenApiClientUtil@11.0.334
+- pkg:nuget/Soenneker.Composio.OpenApiClientUtil@11.0.356
+- pkg:nuget/Soenneker.Composio.OpenApiClientUtil@11.0.359
+- pkg:nuget/Soenneker.Composio.OpenApiClientUtil@11.0.360
+- pkg:nuget/Soenneker.Composio.OpenApiClientUtil@11.0.364
+- pkg:nuget/Soenneker.Composio.OpenApiClientUtil@11.0.366
+- pkg:nuget/Soenneker.Composio.OpenApiClientUtil@11.0.368
 - pkg:nuget/Soenneker.Composio.OpenApiClientUtil@4.0.115
 - pkg:nuget/Soenneker.Composio.OpenApiClientUtil@4.0.128
 - pkg:nuget/Soenneker.Composio.OpenApiClientUtil@4.0.129
