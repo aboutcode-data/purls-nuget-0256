@@ -42,6 +42,7 @@
 - pkg:nuget/LaDeak.CHttp@3.1.1-prerelease-06
 - pkg:nuget/LaDeak.CHttp@3.1.1-prerelease-07
 - pkg:nuget/LaDeak.CHttp@3.1.2-prerelease-01
+- pkg:nuget/LaDeak.CHttp@3.10.2
 - pkg:nuget/LaDeak.CHttp@3.2.0
 - pkg:nuget/LaDeak.CHttp@3.2.0-prerelease-01
 - pkg:nuget/LaDeak.CHttp@3.2.1-prerelease-01
