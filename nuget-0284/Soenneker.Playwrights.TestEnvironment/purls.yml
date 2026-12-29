@@ -26,6 +26,7 @@
 - pkg:nuget/Soenneker.Playwrights.TestEnvironment@11.0.442
 - pkg:nuget/Soenneker.Playwrights.TestEnvironment@11.0.443
 - pkg:nuget/Soenneker.Playwrights.TestEnvironment@11.0.449
+- pkg:nuget/Soenneker.Playwrights.TestEnvironment@11.0.457
 - pkg:nuget/Soenneker.Playwrights.TestEnvironment@4.0.10
 - pkg:nuget/Soenneker.Playwrights.TestEnvironment@4.0.105
 - pkg:nuget/Soenneker.Playwrights.TestEnvironment@4.0.106
