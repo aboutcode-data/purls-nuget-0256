@@ -156,6 +156,7 @@
 - pkg:nuget/Soenneker.Blob.Service@11.0.2725
 - pkg:nuget/Soenneker.Blob.Service@11.0.2733
 - pkg:nuget/Soenneker.Blob.Service@11.0.2735
+- pkg:nuget/Soenneker.Blob.Service@11.0.2739
 - pkg:nuget/Soenneker.Blob.Service@2.0.1
 - pkg:nuget/Soenneker.Blob.Service@2.0.141
 - pkg:nuget/Soenneker.Blob.Service@2.0.142
