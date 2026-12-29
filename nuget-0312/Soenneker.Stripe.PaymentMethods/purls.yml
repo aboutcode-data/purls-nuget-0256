@@ -21,6 +21,7 @@
 - pkg:nuget/Soenneker.Stripe.PaymentMethods@11.0.1397
 - pkg:nuget/Soenneker.Stripe.PaymentMethods@11.0.1403
 - pkg:nuget/Soenneker.Stripe.PaymentMethods@11.0.1407
+- pkg:nuget/Soenneker.Stripe.PaymentMethods@11.0.1414
 - pkg:nuget/Soenneker.Stripe.PaymentMethods@2.1.1
 - pkg:nuget/Soenneker.Stripe.PaymentMethods@2.1.10
 - pkg:nuget/Soenneker.Stripe.PaymentMethods@2.1.11
