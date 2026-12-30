@@ -11,6 +11,7 @@
 - pkg:nuget/Soenneker.Webflow.HttpClients@11.0.161
 - pkg:nuget/Soenneker.Webflow.HttpClients@11.0.164
 - pkg:nuget/Soenneker.Webflow.HttpClients@11.0.166
+- pkg:nuget/Soenneker.Webflow.HttpClients@11.0.170
 - pkg:nuget/Soenneker.Webflow.HttpClients@11.0.80
 - pkg:nuget/Soenneker.Webflow.HttpClients@11.0.83
 - pkg:nuget/Soenneker.Webflow.HttpClients@11.0.90
