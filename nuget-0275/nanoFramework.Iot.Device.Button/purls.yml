@@ -60,5 +60,6 @@
 - pkg:nuget/nanoFramework.Iot.Device.Button@1.2.87
 - pkg:nuget/nanoFramework.Iot.Device.Button@1.2.95
 - pkg:nuget/nanoFramework.Iot.Device.Button@2.0.0-preview.121
+- pkg:nuget/nanoFramework.Iot.Device.Button@2.0.0-preview.157
 - pkg:nuget/nanoFramework.Iot.Device.Button@2.0.0-preview.49
 - pkg:nuget/nanoFramework.Iot.Device.Button@2.0.0-preview.73
