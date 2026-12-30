@@ -22,6 +22,7 @@
 - pkg:nuget/FluentCertificates.Extensions@0.26.1-ci.3
 - pkg:nuget/FluentCertificates.Extensions@0.26.1-ci.7
 - pkg:nuget/FluentCertificates.Extensions@0.26.1-ci.9
+- pkg:nuget/FluentCertificates.Extensions@0.28.1-ci.7
 - pkg:nuget/FluentCertificates.Extensions@0.5.5-ci0002
 - pkg:nuget/FluentCertificates.Extensions@0.5.5-ci0004
 - pkg:nuget/FluentCertificates.Extensions@0.5.5-ci0005
