@@ -35,3 +35,5 @@
 - pkg:nuget/Ama.Enterprise.Licensing@0.2.261127-ci1956
 - pkg:nuget/Ama.Enterprise.Licensing@0.2.261203-ci1509
 - pkg:nuget/Ama.Enterprise.Licensing@0.2.261209-ci1954
+- pkg:nuget/Ama.Enterprise.Licensing@0.2.261227
+- pkg:nuget/Ama.Enterprise.Licensing@0.2.261227-ci1829
