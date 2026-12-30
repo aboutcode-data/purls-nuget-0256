@@ -41,6 +41,8 @@
 - pkg:nuget/Soenneker.Git.Util@11.0.4036
 - pkg:nuget/Soenneker.Git.Util@11.0.4042
 - pkg:nuget/Soenneker.Git.Util@11.0.4043
+- pkg:nuget/Soenneker.Git.Util@11.0.4058
+- pkg:nuget/Soenneker.Git.Util@11.0.4059
 - pkg:nuget/Soenneker.Git.Util@2.1.1
 - pkg:nuget/Soenneker.Git.Util@2.1.10
 - pkg:nuget/Soenneker.Git.Util@2.1.100
