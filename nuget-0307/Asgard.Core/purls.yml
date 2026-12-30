@@ -12,3 +12,4 @@
 - pkg:nuget/Asgard.Core@5.0.2
 - pkg:nuget/Asgard.Core@7.1.0
 - pkg:nuget/Asgard.Core@8.0.0
+- pkg:nuget/Asgard.Core@9.0.1
