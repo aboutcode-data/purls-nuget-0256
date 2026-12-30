@@ -1,4 +1,5 @@
 - pkg:nuget/eQuantic.Core.Data.EntityFramework.SqlServer@10.0.2
+- pkg:nuget/eQuantic.Core.Data.EntityFramework.SqlServer@10.10.0
 - pkg:nuget/eQuantic.Core.Data.EntityFramework.SqlServer@4.3.0
 - pkg:nuget/eQuantic.Core.Data.EntityFramework.SqlServer@4.3.1
 - pkg:nuget/eQuantic.Core.Data.EntityFramework.SqlServer@4.3.10
@@ -41,6 +42,7 @@
 - pkg:nuget/eQuantic.Core.Data.EntityFramework.SqlServer@8.0.8
 - pkg:nuget/eQuantic.Core.Data.EntityFramework.SqlServer@8.0.9
 - pkg:nuget/eQuantic.Core.Data.EntityFramework.SqlServer@8.1.2
+- pkg:nuget/eQuantic.Core.Data.EntityFramework.SqlServer@8.11.0
 - pkg:nuget/eQuantic.Core.Data.EntityFramework.SqlServer@9.0.0
 - pkg:nuget/eQuantic.Core.Data.EntityFramework.SqlServer@9.0.1
 - pkg:nuget/eQuantic.Core.Data.EntityFramework.SqlServer@9.1.2
