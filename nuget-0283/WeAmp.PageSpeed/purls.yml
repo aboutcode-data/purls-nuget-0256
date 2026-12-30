@@ -25,6 +25,7 @@
 - pkg:nuget/WeAmp.PageSpeed@2.0.6
 - pkg:nuget/WeAmp.PageSpeed@2.0.8
 - pkg:nuget/WeAmp.PageSpeed@2.0.9
+- pkg:nuget/WeAmp.PageSpeed@2.14.0
 - pkg:nuget/WeAmp.PageSpeed@2.4.0
 - pkg:nuget/WeAmp.PageSpeed@2.5.2
 - pkg:nuget/WeAmp.PageSpeed@2.6.0
