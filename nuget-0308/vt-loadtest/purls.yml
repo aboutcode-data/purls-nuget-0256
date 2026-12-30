@@ -10,3 +10,4 @@
 - pkg:nuget/vt-loadtest@2.0.3
 - pkg:nuget/vt-loadtest@2.0.6
 - pkg:nuget/vt-loadtest@3.0.2
+- pkg:nuget/vt-loadtest@4.1.5
