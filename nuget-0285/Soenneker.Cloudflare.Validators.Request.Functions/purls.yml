@@ -24,6 +24,7 @@
 - pkg:nuget/Soenneker.Cloudflare.Validators.Request.Functions@11.0.542
 - pkg:nuget/Soenneker.Cloudflare.Validators.Request.Functions@11.0.546
 - pkg:nuget/Soenneker.Cloudflare.Validators.Request.Functions@11.0.547
+- pkg:nuget/Soenneker.Cloudflare.Validators.Request.Functions@11.0.549
 - pkg:nuget/Soenneker.Cloudflare.Validators.Request.Functions@3.0.1
 - pkg:nuget/Soenneker.Cloudflare.Validators.Request.Functions@3.0.10
 - pkg:nuget/Soenneker.Cloudflare.Validators.Request.Functions@3.0.11
