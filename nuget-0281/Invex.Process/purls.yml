@@ -9,4 +9,6 @@
 - pkg:nuget/Invex.Process@2.3.0-rc.2
 - pkg:nuget/Invex.Process@2.4.0
 - pkg:nuget/Invex.Process@2.4.0-rc.2
+- pkg:nuget/Invex.Process@2.5.0
+- pkg:nuget/Invex.Process@2.5.0-rc.19
 - pkg:nuget/Invex.Process@2.5.0-rc.8
