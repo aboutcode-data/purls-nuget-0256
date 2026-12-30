@@ -5,3 +5,4 @@
 - pkg:nuget/DotCov.Tool@4.3.0
 - pkg:nuget/DotCov.Tool@4.7.1
 - pkg:nuget/DotCov.Tool@4.8.1
+- pkg:nuget/DotCov.Tool@4.8.4
