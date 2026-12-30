@@ -26,5 +26,6 @@
 - pkg:nuget/TestIt.ApiClient@5.2.2
 - pkg:nuget/TestIt.ApiClient@5.2.2-TMS-5.4.1
 - pkg:nuget/TestIt.ApiClient@5.2.3
+- pkg:nuget/TestIt.ApiClient@5.5.10
 - pkg:nuget/TestIt.ApiClient@5.5.3
 - pkg:nuget/TestIt.ApiClient@5.5.7
