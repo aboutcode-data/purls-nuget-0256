@@ -73,3 +73,4 @@
 - pkg:nuget/CyberEye.EventBusKafka.Lib@3.0.39
 - pkg:nuget/CyberEye.EventBusKafka.Lib@3.0.45
 - pkg:nuget/CyberEye.EventBusKafka.Lib@4.0.0
+- pkg:nuget/CyberEye.EventBusKafka.Lib@4.1.0
