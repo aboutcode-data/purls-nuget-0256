@@ -2090,4 +2090,7 @@
 - pkg:nuget/Uno.WinUI.DevServer@7.2.0-dev.416
 - pkg:nuget/Uno.WinUI.DevServer@7.2.0-dev.419
 - pkg:nuget/Uno.WinUI.DevServer@7.2.0-dev.443
+- pkg:nuget/Uno.WinUI.DevServer@7.2.0-dev.464
+- pkg:nuget/Uno.WinUI.DevServer@7.2.0-dev.469
+- pkg:nuget/Uno.WinUI.DevServer@7.2.0-dev.486
 - pkg:nuget/Uno.WinUI.DevServer@7.2.0-dev.90
