@@ -65,5 +65,7 @@
 - pkg:nuget/Kronikol.Extensions.Elasticsearch@5.36.5
 - pkg:nuget/Kronikol.Extensions.Elasticsearch@5.4.2
 - pkg:nuget/Kronikol.Extensions.Elasticsearch@5.41.0
+- pkg:nuget/Kronikol.Extensions.Elasticsearch@5.43.0
+- pkg:nuget/Kronikol.Extensions.Elasticsearch@5.45.3
 - pkg:nuget/Kronikol.Extensions.Elasticsearch@5.6.0
 - pkg:nuget/Kronikol.Extensions.Elasticsearch@5.7.3
