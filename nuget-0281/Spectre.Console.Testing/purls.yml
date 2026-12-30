@@ -376,3 +376,5 @@
 - pkg:nuget/Spectre.Console.Testing@0.57.3-alpha.0.8
 - pkg:nuget/Spectre.Console.Testing@0.57.3-alpha.0.80
 - pkg:nuget/Spectre.Console.Testing@0.57.3-alpha.0.81
+- pkg:nuget/Spectre.Console.Testing@0.57.3-alpha.0.85
+- pkg:nuget/Spectre.Console.Testing@0.58.0
