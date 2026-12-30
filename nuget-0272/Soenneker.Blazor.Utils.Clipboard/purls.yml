@@ -23,6 +23,7 @@
 - pkg:nuget/Soenneker.Blazor.Utils.Clipboard@11.0.238
 - pkg:nuget/Soenneker.Blazor.Utils.Clipboard@11.0.241
 - pkg:nuget/Soenneker.Blazor.Utils.Clipboard@11.0.255
+- pkg:nuget/Soenneker.Blazor.Utils.Clipboard@11.0.261
 - pkg:nuget/Soenneker.Blazor.Utils.Clipboard@4.0.1
 - pkg:nuget/Soenneker.Blazor.Utils.Clipboard@4.0.10
 - pkg:nuget/Soenneker.Blazor.Utils.Clipboard@4.0.113
