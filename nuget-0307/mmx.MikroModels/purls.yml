@@ -754,6 +754,8 @@
 - pkg:nuget/mmx.MikroModels@1.0.164
 - pkg:nuget/mmx.MikroModels@1.0.164-alpha.0.2
 - pkg:nuget/mmx.MikroModels@1.0.168
+- pkg:nuget/mmx.MikroModels@1.0.172
+- pkg:nuget/mmx.MikroModels@1.0.173
 - pkg:nuget/mmx.MikroModels@1.0.18-alpha.0.2
 - pkg:nuget/mmx.MikroModels@1.0.19
 - pkg:nuget/mmx.MikroModels@1.0.2
