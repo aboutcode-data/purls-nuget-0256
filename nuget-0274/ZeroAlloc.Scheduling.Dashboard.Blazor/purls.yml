@@ -14,3 +14,4 @@
 - pkg:nuget/ZeroAlloc.Scheduling.Dashboard.Blazor@2.2.9
 - pkg:nuget/ZeroAlloc.Scheduling.Dashboard.Blazor@2.3.0
 - pkg:nuget/ZeroAlloc.Scheduling.Dashboard.Blazor@2.3.1
+- pkg:nuget/ZeroAlloc.Scheduling.Dashboard.Blazor@3.0.5
