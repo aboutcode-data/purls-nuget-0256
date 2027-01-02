@@ -55,6 +55,7 @@
 - pkg:nuget/Pulumi.Akamai@12.2.0-alpha.1797252551
 - pkg:nuget/Pulumi.Akamai@13.0.0
 - pkg:nuget/Pulumi.Akamai@13.0.0-alpha.1798119672
+- pkg:nuget/Pulumi.Akamai@13.1.0-alpha.1798780337
 - pkg:nuget/Pulumi.Akamai@2.0.0
 - pkg:nuget/Pulumi.Akamai@2.0.0-alpha.1618412128%2Bffe297d8
 - pkg:nuget/Pulumi.Akamai@2.0.0-alpha.1618659504%2B7e2cd67a
