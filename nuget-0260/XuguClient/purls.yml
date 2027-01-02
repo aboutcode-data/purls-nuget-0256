@@ -4,3 +4,4 @@
 - pkg:nuget/XuguClient@3.3.4-bionic
 - pkg:nuget/XuguClient@3.3.5-bionic
 - pkg:nuget/XuguClient@3.3.6-bionic
+- pkg:nuget/XuguClient@4.0.1
