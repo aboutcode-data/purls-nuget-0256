@@ -30,7 +30,10 @@
 - pkg:nuget/ghul.project@13.12.0
 - pkg:nuget/ghul.project@13.13.0
 - pkg:nuget/ghul.project@13.13.1
+- pkg:nuget/ghul.project@13.15.1
 - pkg:nuget/ghul.project@13.8.0
+- pkg:nuget/ghul.project@14.0.0
+- pkg:nuget/ghul.project@14.1.0
 - pkg:nuget/ghul.project@3.0.1
 - pkg:nuget/ghul.project@3.1.0
 - pkg:nuget/ghul.project@5.1.1
