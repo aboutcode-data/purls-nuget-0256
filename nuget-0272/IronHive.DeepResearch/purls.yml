@@ -1,4 +1,5 @@
 - pkg:nuget/IronHive.DeepResearch@0.103.0
+- pkg:nuget/IronHive.DeepResearch@0.106.0
 - pkg:nuget/IronHive.DeepResearch@0.11.0
 - pkg:nuget/IronHive.DeepResearch@0.12.12
 - pkg:nuget/IronHive.DeepResearch@0.14.0
